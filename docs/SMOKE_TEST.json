@@ -1,0 +1,56 @@
+{
+  "synthetic_only": true,
+  "model_checks": [
+    {
+      "dataset": "WISDM",
+      "shape": [
+        200,
+        3
+      ],
+      "TEMS_added_parameters": 8149,
+      "same_seed_common_initialization": true,
+      "finite_forward_backward": true,
+      "axis_permutation_invariance": true
+    },
+    {
+      "dataset": "UCI_HAR",
+      "shape": [
+        128,
+        9
+      ],
+      "TEMS_added_parameters": 8149,
+      "same_seed_common_initialization": true,
+      "finite_forward_backward": true,
+      "axis_permutation_invariance": true
+    },
+    {
+      "dataset": "USC_HAD",
+      "shape": [
+        256,
+        6
+      ],
+      "TEMS_added_parameters": 8149,
+      "same_seed_common_initialization": true,
+      "finite_forward_backward": true,
+      "axis_permutation_invariance": true
+    },
+    {
+      "dataset": "PAMAP2",
+      "shape": [
+        171,
+        36
+      ],
+      "TEMS_added_parameters": 8149,
+      "same_seed_common_initialization": true,
+      "finite_forward_backward": true,
+      "axis_permutation_invariance": true
+    }
+  ],
+  "fit_evaluate_cli": {
+    "cnn": true,
+    "tems": true,
+    "validation_only_selection": true,
+    "synthetic_test_windows": 6
+  },
+  "passed": true
+}

@@ -1,0 +1,46 @@
+{
+  "WISDM": {
+    "shape": [
+      4930,
+      200,
+      3
+    ],
+    "pool_hashes": {
+      "x.npy": "00d36033f71065b09549c6e1fbc75dda8c612888cb07bedd19c9ac6c8ef7e8fd",
+      "y.npy": "bc7367dcf7cf7762fccceabef89a27d09721a5edae3243142a970d537b3a0141"
+    }
+  },
+  "USC_HAD": {
+    "shape": [
+      20724,
+      256,
+      6
+    ],
+    "pool_hashes": {
+      "x.npy": "d7d1740f8c1e13272e6f464817d0028769ba1e6724a95eb0b8f9d25641533157",
+      "y.npy": "f7681b85c31815bf3b8247473f8f1d1c8cc9b843f7962516515576a9fef96c87"
+    }
+  },
+  "PAMAP2": {
+    "shape": [
+      7458,
+      171,
+      36
+    ],
+    "pool_hashes": {
+      "x.npy": "e4a7ec2f77a4c969c87cd8c76603058ff23820545d37c975d1767e00f8c09052",
+      "y.npy": "8417217fbca323e6f9533e29da90219af1c0bac9fe339ad07493cfe87cf11c88"
+    }
+  },
+  "UCI_HAR": {
+    "shape": [
+      20404,
+      128,
+      9
+    ],
+    "pool_hashes": {
+      "x.npy": "0c3bb33237326a69357d40577eb2d018c7816cb7737642747a460972743302ef",
+      "y.npy": "2910c531eccd2cf181a4cde4a25b48e1774ef9c34f73b089bb5b3533202141aa"
+    }
+  }
+}

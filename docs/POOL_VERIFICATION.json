@@ -1,0 +1,38 @@
+{
+  "WISDM": {
+    "x_matches": true,
+    "y_matches": true,
+    "shape": [
+      4930,
+      200,
+      3
+    ]
+  },
+  "USC_HAD": {
+    "x_matches": true,
+    "y_matches": true,
+    "shape": [
+      20724,
+      256,
+      6
+    ]
+  },
+  "PAMAP2": {
+    "x_matches": true,
+    "y_matches": true,
+    "shape": [
+      7458,
+      171,
+      36
+    ]
+  },
+  "UCI_HAR": {
+    "x_matches": true,
+    "y_matches": true,
+    "shape": [
+      20404,
+      128,
+      9
+    ]
+  }
+}
