@@ -2,9 +2,6 @@
 
 Research code for **TEMS: Temporal Enhancement with Motion Structure for Sensor-Based Human Activity Recognition**.
 
-Can Bu, Zhiyuan Yang, Liangze Tao, Lei Zhang, Pan Wang, Yongming Huang.
-Manuscript in preparation. Corresponding author: Yongming Huang (huang-ym@seu.edu.cn).
-
 ## Method
 
 TEMS organizes channel selection, temporal selection, and local motion structure in a residual module. The structural branch combines feature content, signed temporal differences, and absolute differences. Input-dependent routing and a grouped projection update a shared per-axis CNN representation. At 128 channels the module adds 8,149 parameters, independently of the sensor-axis count. The archived implementation uses the internal name `MSTE`; `axis_full` corresponds to TEMS and `axis_base` to CNN.
