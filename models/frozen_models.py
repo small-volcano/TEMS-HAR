@@ -89,6 +89,7 @@ class MSTE(nn.Module):
         if "structure" in self.branch_names and self.branch_count > 1:
             with torch.no_grad():
                 self.branch_router.bias[self.branch_names.index("structure")] = 2.0
+        self.branch_router.requires_grad_(False)
         groups = 8 if channels % 8 == 0 else 1
         self.output_projection = nn.Sequential(
             nn.Conv1d(channels, channels, kernel_size=1, groups=groups, bias=False),
@@ -134,8 +135,8 @@ class MSTE(nn.Module):
 
     def _route(self, parts: list[torch.Tensor]) -> tuple[torch.Tensor, torch.Tensor]:
         stacked = torch.stack(parts, dim=1)
-        descriptors = torch.log1p(stacked.abs().mean(dim=(2, 3)))
-        weights = torch.softmax(self.branch_router(descriptors), dim=1)
+        # The fixed-initial model shares a single set of coefficients across windows.
+        weights = self.branch_router.bias.softmax(dim=0).expand(stacked.shape[0], -1)
         fused = (stacked * weights[:, :, None, None]).sum(dim=1)
         return fused, weights
 

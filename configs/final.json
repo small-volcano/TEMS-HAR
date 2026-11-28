@@ -8,7 +8,7 @@
   "batch_size": 128,
   "datasets": {
     "WISDM": {
-      "epochs": 200,
+      "epochs": 500,
       "cnn": [
         0.003,
         0.0001,
@@ -27,7 +27,7 @@
       "stride": 200
     },
     "UCI_HAR": {
-      "epochs": 300,
+      "epochs": 500,
       "cnn": [
         0.003,
         0.0001,
@@ -46,7 +46,7 @@
       "stride": 32
     },
     "USC_HAD": {
-      "epochs": 200,
+      "epochs": 500,
       "cnn": [
         0.003,
         0.0001,
@@ -65,7 +65,7 @@
       "stride": 128
     },
     "PAMAP2": {
-      "epochs": 200,
+      "epochs": 500,
       "cnn": [
         0.002,
         0.0001,
